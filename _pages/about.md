@@ -5,7 +5,6 @@ author_profile: true
 redirect_from:
   - /about/
   - /about.html
-
 ---
 
 # Junteng Liu
@@ -56,7 +55,7 @@ Professor Junxian He leads the HKUST NLP Group. The HKUST NLP Group is a researc
 * **Venue:** Arxiv, 2025
 * **Code repository:** Has a GitHub code repository.
 
-### 2. On the Perception bottleneck of VLMs for Chart Understanding
+### 2. On the Perception Bottleneck of VLMs for Chart Understanding
 
 * **Authors:** Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
 * **Role:** First author
