@@ -5,21 +5,22 @@ author_profile: true
 redirect_from:
   - /about/
   - /about.html
+
 ---
 
 # Junteng Liu
 
-Junteng Liu is a first-year Ph.D. candidate at the HKUST NLP Group. He graduated from Shanghai Jiao Tong University (SJTU) in June 2024. His research focuses on natural language processing and machine learning.
+Junteng Liu is a first-year Ph.D. candidate at the HKUST NLP Group. Junteng Liu graduated from Shanghai Jiao Tong University (SJTU) in June 2024. Junteng Liu's research focuses on natural language processing and machine learning.
 
 ## Academic Background
 
 * **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present.
   * First-year Ph.D. candidate at the HKUST NLP Group.
-  * Professor Junxian He is his Ph.D. supervisor.
+  * Professor Junxian He is Junteng Liu's Ph.D. supervisor.
 * **B.Eng.**, Shanghai Jiao Tong University, 2020–2024.
   * Graduated in June 2024.
 
-Professor Junxian He leads the HKUST NLP Group. The HKUST NLP Group is a research group at Hong Kong University of Science and Technology that focuses on natural language processing research. Professor Junxian He previously advised Junteng Liu during his undergraduate studies at SJTU.
+Professor Junxian He leads the HKUST NLP Group. The HKUST NLP Group is a research group at Hong Kong University of Science and Technology that focuses on natural language processing research. Professor Junxian He previously advised Junteng Liu during Junteng Liu's undergraduate studies at SJTU.
 
 ## Research Experience
 
@@ -55,7 +56,7 @@ Professor Junxian He leads the HKUST NLP Group. The HKUST NLP Group is a researc
 * **Venue:** Arxiv, 2025
 * **Code repository:** Has a GitHub code repository.
 
-### 2. On the Perception Bottleneck of VLMs for Chart Understanding
+### 2. On the Perception bottleneck of VLMs for Chart Understanding
 
 * **Authors:** Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
 * **Role:** First author
